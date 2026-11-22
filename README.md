@@ -2,7 +2,8 @@
 A modular workflow automation toolkit for Windows built with AutoHotkey v2. Each module can be toggled on/off from the system tray and all settings are persisted in `config.ini`.
 
 ## Targets for future improvement / goals
-- ~~Conflict detection: warns if choosen hotkeys overlap before applying. (within and across modules)~~ ✅ Done (basic): a warning dialog lists any hotkey/abbreviation registered by two or more enabled modules, at startup and when enabling a module from the tray.
+- ~~Conflict detection: warns if choosen hotkeys overlap before applying. (within and across modules)~~
+- Done (basic): a warning dialog lists any hotkey/abbreviation registered by two or more enabled modules, at startup and when enabling a module from the tray.
 - easy accessibility settings UI: small GUI for toggles, keybinds, text lists. (no INI editing required)
 - “Safe Defaults” profile: a preset that avoids common conflicts and uses conservative hotkeys.
 - One-click restore: Reset to defaults + Backup/Restore config from tray.
